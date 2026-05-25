@@ -1,0 +1,1 @@
+module github.com/xistey/json-api\n\ngo 1.22
